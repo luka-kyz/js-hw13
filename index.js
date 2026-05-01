@@ -109,7 +109,7 @@
 //   { name: "potato", price: 100, quantity: 1 },
 // ];
 
-// console.log(calculateTotalPrice(productsList, "apple"));
+//console.log(calculateTotalPrice(productsList, "apple"));
 
 const Transaction = {
   DEPOSIT: "deposit",
